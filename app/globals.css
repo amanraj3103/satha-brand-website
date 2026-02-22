@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;700&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #F5F5DC;
+  --foreground: #032B44;
+  --primary: #F5F5DC;
+  --secondary: #032B44;
+  --accent: #FFC67D;
+  --sage: #BCEC3C5;
+  --turquoise: #1ABC9C;
+  --coral: #FFC67D;
+  --yellow: #F7DC6F;
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body);
+}
